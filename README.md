@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://www.yannkwuimi.com"><img src="https://img.shields.io/badge/Portfolio-yannkwuimi.com-7dd3c0?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0a0c10" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/yann-leonce-kwuimi-dchoua-622434321/"><img src="https://img.shields.io/badge/LinkedIn-Yann%20Kwuimi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0c10" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/yannkwuimi/"><img src="https://img.shields.io/badge/LinkedIn-Yann%20Kwuimi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0c10" alt="LinkedIn"></a>
   <a href="mailto:yannkwuimi@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-7dd3c0?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0c10" alt="Email"></a>
 </p>
 
