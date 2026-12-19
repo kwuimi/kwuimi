@@ -48,10 +48,10 @@
 ### ⭐ Featured projects
 | Project | What it does | Stack |
 |---|---|---|
-| **PriceWise AI** | Predicts used-car prices from 4,000+ real listings and compares model reliability by vehicle segment | Python · scikit-learn · Random Forest |
-| **Smart parking system** | Ultrasonic sensor detection, servo-driven barrier, multithreaded state machine and live web dashboard | Python · Flask · embedded |
-| **Microservices e-commerce** | Full online store: catalog, cart, checkout, auth and admin dashboard | Next.js · React · Django |
-| **Urban traffic simulator** | Traffic-light simulation built on Command, Observer, Iterator and Mediator design patterns | Java |
+| [**PriceWise AI**](https://github.com/kwuimi/pricewise-ai) | Predicts used-car prices from 4,000+ real listings and compares model reliability by vehicle segment | Python · scikit-learn · Random Forest |
+| [**Smart parking system**](https://github.com/kwuimi/smart-parking) | Ultrasonic sensor detection, servo-driven barrier, multithreaded state machine and live web dashboard | Python · Flask · embedded |
+| [**Microservices e-commerce**](https://github.com/kwuimi/ecommerce-microservices) | Full online store: catalog, cart, checkout, auth and admin dashboard | Next.js · React · Django |
+| [**Urban traffic simulator**](https://github.com/kwuimi/urban-traffic-simulator) | Traffic-light simulation built on Command, Observer, Iterator and Mediator design patterns | Java |
 | **Bingo — Keys of Destiny** | Original 2D video game | Godot · GDScript |
 | [**Lost & found manager**](https://github.com/kwuimi/objets-perdus-ecole) | Web app to report and manage lost items at school | PHP · MySQL |
 | [**Portfolio**](https://github.com/kwuimi/portfolio) | My multilingual portfolio (5 languages), live at [yannkwuimi.com](https://www.yannkwuimi.com) | HTML · CSS · JavaScript |
