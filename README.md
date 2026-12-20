@@ -49,6 +49,7 @@
 | Project | What it does | Stack |
 |---|---|---|
 | [**PriceWise AI**](https://github.com/kwuimi/pricewise-ai) | Predicts used-car prices from 4,000+ real listings and compares model reliability by vehicle segment | Python · scikit-learn · Random Forest |
+| [**Bingo — Keys of Destiny**](https://github.com/GladysTonlio/Bingo-KeysofDestiny) | 2D platformer built as a team of two: three worlds, three magic keys, a final boss. [Download for Windows](https://github.com/GladysTonlio/Bingo-KeysofDestiny/releases/latest) | Godot 4 · GDScript |
 | [**Smart parking system**](https://github.com/kwuimi/smart-parking) | Ultrasonic sensor detection, servo-driven barrier, multithreaded state machine and live web dashboard | Python · Flask · embedded |
 | [**Microservices e-commerce**](https://github.com/kwuimi/ecommerce-microservices) | Full online store: catalog, cart, checkout, auth and admin dashboard | Next.js · React · Django |
 | [**Urban traffic simulator**](https://github.com/kwuimi/urban-traffic-simulator) | Traffic-light simulation built on Command, Observer, Iterator and Mediator design patterns | Java |
